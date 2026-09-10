@@ -52,7 +52,7 @@ export default function Hero() {
                 <FaArrowRight className="h-4 w-4" />
               </a>
               <a
-                href={`${import.meta.env.BASE_URL}Mayank_Chandravanshi_Resume.pdf`}
+                href={`${import.meta.env.BASE_URL}Mayank_Chandravanshi2027.docx - Google Docs.pdf`}
                 download="Mayank_Chandravanshi_Resume.pdf"
                 className="secondary-action"
               >
